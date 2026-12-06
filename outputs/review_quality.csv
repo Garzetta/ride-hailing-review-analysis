@@ -1,0 +1,4 @@
+app,reviews_per_day,pct_two_words_or_less,pct_duplicate_text,avg_rating_all,avg_rating_5plus_words,avg_rating_10plus_words,reviews_5plus_words,reviews_10plus_words
+Grab,66.3,45.2,35.4,3.99,2.85,2.23,1423,870
+Gojek,80.2,23.7,14.8,2.83,2.1,1.81,2881,2131
+Maxim,108.6,51.0,43.1,4.31,3.26,2.48,1897,998

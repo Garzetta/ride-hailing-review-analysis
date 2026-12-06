@@ -1,0 +1,43 @@
+app,category,mentions,pct_of_negative_reviews,per_100_reviews
+Gojek,Driver availability & waiting,1076,46.9,24.4
+Gojek,Food & delivery order issues,706,30.8,16.0
+Gojek,Cancellations,425,18.5,9.6
+Gojek,App bugs & performance,400,17.4,9.1
+Gojek,Price & fees,369,16.1,8.4
+Gojek,"Payment, wallet & refund",311,13.6,7.1
+Gojek,Budget mode (Hemat/Murah),237,10.3,5.4
+Gojek,Promo & vouchers,219,9.5,5.0
+Gojek,Customer service,168,7.3,3.8
+Gojek,Maps & location,150,6.5,3.4
+Gojek,Driver behaviour,146,6.4,3.3
+Gojek,Account & login,113,4.9,2.6
+Gojek,Ads & notifications,46,2.0,1.0
+Gojek,Driver welfare & commission,36,1.6,0.8
+Grab,Driver availability & waiting,236,27.8,6.5
+Grab,Cancellations,150,17.7,4.1
+Grab,Food & delivery order issues,146,17.2,4.0
+Grab,Price & fees,132,15.5,3.6
+Grab,App bugs & performance,122,14.4,3.3
+Grab,Maps & location,99,11.7,2.7
+Grab,"Payment, wallet & refund",98,11.5,2.7
+Grab,Account & login,61,7.2,1.7
+Grab,Customer service,57,6.7,1.6
+Grab,Driver behaviour,56,6.6,1.5
+Grab,Promo & vouchers,49,5.8,1.3
+Grab,Budget mode (Hemat/Murah),37,4.4,1.0
+Grab,Ads & notifications,35,4.1,1.0
+Grab,Driver welfare & commission,8,0.9,0.2
+Maxim,Driver availability & waiting,219,23.7,3.7
+Maxim,"Payment, wallet & refund",182,19.7,3.0
+Maxim,App bugs & performance,156,16.9,2.6
+Maxim,Price & fees,148,16.0,2.5
+Maxim,Maps & location,131,14.2,2.2
+Maxim,Driver behaviour,99,10.7,1.7
+Maxim,Cancellations,81,8.8,1.4
+Maxim,Food & delivery order issues,77,8.3,1.3
+Maxim,Account & login,61,6.6,1.0
+Maxim,Customer service,37,4.0,0.6
+Maxim,Budget mode (Hemat/Murah),30,3.3,0.5
+Maxim,Driver welfare & commission,30,3.3,0.5
+Maxim,Promo & vouchers,15,1.6,0.3
+Maxim,Ads & notifications,5,0.5,0.1

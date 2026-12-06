@@ -1,0 +1,43 @@
+app,category,before,after,change
+Grab,Driver availability & waiting,7.4,11.4,4.0
+Grab,Cancellations,4.4,5.7,1.3
+Grab,Driver behaviour,3.8,3.1,-0.7
+Grab,Price & fees,4.9,7.0,2.1
+Grab,Budget mode (Hemat/Murah),2.3,3.4,1.1
+Grab,Promo & vouchers,3.1,3.6,0.5
+Grab,App bugs & performance,4.8,5.2,0.4
+Grab,Account & login,1.7,2.7,1.0
+Grab,Maps & location,4.0,3.9,-0.1
+Grab,"Payment, wallet & refund",3.4,4.3,0.9
+Grab,Customer service,1.9,3.4,1.5
+Grab,Food & delivery order issues,5.7,7.0,1.3
+Grab,Driver welfare & commission,0.3,0.6,0.3
+Grab,Ads & notifications,1.1,1.3,0.2
+Gojek,Driver availability & waiting,26.6,32.2,5.6
+Gojek,Cancellations,10.4,11.9,1.5
+Gojek,Driver behaviour,3.9,4.5,0.6
+Gojek,Price & fees,10.3,11.4,1.1
+Gojek,Budget mode (Hemat/Murah),6.2,8.3,2.1
+Gojek,Promo & vouchers,7.1,7.4,0.3
+Gojek,App bugs & performance,10.7,12.9,2.2
+Gojek,Account & login,3.0,3.0,0.0
+Gojek,Maps & location,4.1,5.2,1.1
+Gojek,"Payment, wallet & refund",8.9,10.1,1.2
+Gojek,Customer service,4.7,4.3,-0.4
+Gojek,Food & delivery order issues,19.0,20.8,1.8
+Gojek,Driver welfare & commission,1.3,0.8,-0.5
+Gojek,Ads & notifications,1.2,1.2,0.0
+Maxim,Driver availability & waiting,5.9,4.6,-1.3
+Maxim,Cancellations,1.8,2.0,0.2
+Maxim,Driver behaviour,7.2,7.9,0.7
+Maxim,Price & fees,5.8,4.4,-1.4
+Maxim,Budget mode (Hemat/Murah),3.1,3.2,0.1
+Maxim,Promo & vouchers,0.6,0.4,-0.2
+Maxim,App bugs & performance,3.9,3.5,-0.4
+Maxim,Account & login,1.4,1.1,-0.3
+Maxim,Maps & location,3.8,3.2,-0.6
+Maxim,"Payment, wallet & refund",4.8,3.2,-1.6
+Maxim,Customer service,1.7,1.4,-0.3
+Maxim,Food & delivery order issues,2.3,1.6,-0.7
+Maxim,Driver welfare & commission,0.8,0.3,-0.5
+Maxim,Ads & notifications,0.2,0.3,0.1

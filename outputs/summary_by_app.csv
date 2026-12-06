@@ -1,0 +1,4 @@
+app,reviews,avg_rating,pct_negative,pct_5_star,reply_rate_negative,reply_rate_positive,median_reply_hours_negative,pct_replied_within_24h_negative,pct_replies_personalized,median_words_negative
+Grab,3646,3.99,23.3,68.6,96.8,28.8,10.7,70.9,0.1,15
+Gojek,4410,2.83,52.0,38.7,96.5,1.7,0.7,96.8,86.5,17
+Maxim,5975,4.31,15.4,77.3,7.5,2.6,21.8,55.1,0.0,14
